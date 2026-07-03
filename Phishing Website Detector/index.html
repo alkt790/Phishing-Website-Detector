@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Phishing Website Detector</title>
+
+    <link rel="stylesheet"
+          href="style.css">
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="background"></div>
+
+<div class="container">
+
+    <header>
+
+        <h1>🛡 Phishing Website Detector</h1>
+
+        <p>
+            Detect suspicious URLs using JavaScript
+        </p>
+
+    </header>
+
+    <section class="card">
+
+        <h2>Scan Website URL</h2>
+
+        <div class="inputBox">
+
+            <input
+                type="text"
+                id="urlInput"
+                placeholder="https://example.com">
+
+            <button id="scanBtn">
+
+                Scan URL
+
+            </button>
+
+        </div>
+
+        <div class="loader"
+             id="loader">
+
+            <div class="progress">
+
+                <div class="progress-bar"
+                     id="progressBar">
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="result"
+             id="result">
+
+            <div class="status"
+                 id="status">
+
+                Waiting for Scan...
+
+            </div>
+
+            <div class="risk">
+
+                Risk Score
+
+                <span id="riskScore">
+
+                    0%
+
+                </span>
+
+            </div>
+
+            <ul id="reasons">
+
+            </ul>
+
+        </div>
+
+    </section>    <!-- ================= SCAN HISTORY ================= -->
+
+    <section class="card">
+
+        <h2>Recent Scan History</h2>
+
+        <div id="history">
+
+            <p class="empty">
+
+                No scans yet.
+
+            </p>
+
+        </div>
+
+        <button id="clearHistory">
+
+            Clear History
+
+        </button>
+
+    </section>
+
+
+    <!-- ================= HOW IT WORKS ================= -->
+
+    <section class="card">
+
+        <h2>How It Works</h2>
+
+        <div class="info">
+
+            <div class="info-box">
+
+                <h3>🔒 HTTPS Check</h3>
+
+                <p>
+                    Detects whether the website uses a secure HTTPS connection.
+                </p>
+
+            </div>
+
+            <div class="info-box">
+
+                <h3>🌐 Domain Analysis</h3>
+
+                <p>
+                    Checks for suspicious domains, IP addresses, excessive dots,
+                    and unusual hyphens.
+                </p>
+
+            </div>
+
+            <div class="info-box">
+
+                <h3>⚠ Suspicious Keywords</h3>
+
+                <p>
+                    Looks for phishing-related words like login, verify,
+                    account, secure, update, banking, wallet and more.
+                </p>
+
+            </div>
+
+            <div class="info-box">
+
+                <h3>📊 Risk Score</h3>
+
+                <p>
+                    Calculates a risk score and classifies the URL as
+                    Safe, Suspicious or Dangerous.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <p>
+            © 2026 Phishing Website Detector |
+            Built using HTML, CSS & JavaScript
+        </p>
+
+    </footer>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

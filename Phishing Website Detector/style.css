@@ -1,0 +1,314 @@
+/* ===========================
+   GOOGLE FONT
+=========================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #0f172a, #111827, #1e293b);
+    color: #fff;
+    overflow-x: hidden;
+}
+
+/* ===========================
+   BACKGROUND
+=========================== */
+
+.background {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background:
+        radial-gradient(circle at top left, rgba(0,255,255,.18), transparent 40%),
+        radial-gradient(circle at bottom right, rgba(0,140,255,.18), transparent 45%);
+    z-index: -1;
+}
+
+/* ===========================
+   CONTAINER
+=========================== */
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 40px auto;
+}
+
+/* ===========================
+   HEADER
+=========================== */
+
+header {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+header h1 {
+    font-size: 42px;
+    color: #00e5ff;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #cbd5e1;
+    font-size: 17px;
+}
+
+/* ===========================
+   CARD
+=========================== */
+
+.card {
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,.15);
+    backdrop-filter: blur(18px);
+    border-radius: 20px;
+    padding: 30px;
+    margin-bottom: 30px;
+    box-shadow: 0 10px 30px rgba(0,0,0,.35);
+}
+
+.card h2 {
+    margin-bottom: 20px;
+    color: #00e5ff;
+}
+
+/* ===========================
+   INPUT
+=========================== */
+
+.inputBox {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.inputBox input {
+    flex: 1;
+    min-width: 250px;
+    padding: 15px;
+    border: none;
+    border-radius: 12px;
+    outline: none;
+    font-size: 16px;
+}
+
+.inputBox button {
+    padding: 15px 30px;
+    background: #00c853;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+    transition: .3s;
+}
+
+.inputBox button:hover {
+    background: #00a844;
+    transform: translateY(-2px);
+}
+
+/* ===========================
+   LOADER
+=========================== */
+
+.loader {
+    margin-top: 25px;
+    display: none;
+}
+
+.progress {
+    width: 100%;
+    height: 12px;
+    background: rgba(255,255,255,.12);
+    border-radius: 30px;
+    overflow: hidden;
+}
+
+.progress-bar {
+    width: 0%;
+    height: 100%;
+    background: linear-gradient(to right,#00e5ff,#00ff95);
+    transition: width .3s;
+}
+
+/* ===========================
+   RESULT
+=========================== */
+
+.result {
+    margin-top: 30px;
+}
+
+.status {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.safe {
+    color: #00e676;
+}
+
+.warning {
+    color: #ffd600;
+}
+
+.danger {
+    color: #ff5252;
+}
+
+.risk {
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+#riskScore {
+    font-weight: bold;
+    color: #00e5ff;
+}
+
+/* ===========================
+   REASONS
+=========================== */
+
+#reasons {
+    padding-left: 20px;
+}
+
+#reasons li {
+    margin-bottom: 10px;
+    line-height: 1.5;
+}
+
+/* ===========================
+   HISTORY
+=========================== */
+
+#history {
+    margin-top: 15px;
+}
+
+.history-item {
+    background: rgba(255,255,255,.08);
+    border-left: 5px solid #00e5ff;
+    padding: 12px;
+    border-radius: 10px;
+    margin-bottom: 12px;
+    word-break: break-word;
+}
+
+.empty {
+    color: #bbb;
+}
+
+#clearHistory {
+    margin-top: 20px;
+    padding: 12px 25px;
+    background: crimson;
+    border: none;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+#clearHistory:hover {
+    background: #b00020;
+}
+
+/* ===========================
+   INFO BOXES
+=========================== */
+
+.info {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+    gap: 20px;
+}
+
+.info-box {
+    background: rgba(255,255,255,.07);
+    padding: 20px;
+    border-radius: 15px;
+    transition: .3s;
+}
+
+.info-box:hover {
+    transform: translateY(-6px);
+    background: rgba(255,255,255,.12);
+}
+
+.info-box h3 {
+    color: #00e5ff;
+    margin-bottom: 10px;
+}
+
+.info-box p {
+    color: #d1d5db;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+/* ===========================
+   FOOTER
+=========================== */
+
+footer {
+    text-align: center;
+    color: #cbd5e1;
+    margin-top: 40px;
+    padding-bottom: 20px;
+}
+
+/* ===========================
+   SCROLLBAR
+=========================== */
+
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #00e5ff;
+    border-radius: 20px;
+}
+
+::-webkit-scrollbar-track {
+    background: #111827;
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media (max-width: 768px) {
+
+    header h1 {
+        font-size: 30px;
+    }
+
+    .inputBox {
+        flex-direction: column;
+    }
+
+    .inputBox button {
+        width: 100%;
+    }
+
+    .status {
+        font-size: 22px;
+    }
+
+    .card {
+        padding: 20px;
+    }
+}
